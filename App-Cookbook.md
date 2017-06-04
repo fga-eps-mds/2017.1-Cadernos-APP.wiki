@@ -75,7 +75,7 @@ export {
 Com isso a Screen já reconhecida dentro do modulo screens.
 Agora vá até as rotas e crie uma rota para a tela(src/components/app-route/app-route.component.js):
 
-```
+```javascript
 import React, { Component } from 'react';
 
 import { Router, Scene } from 'react-native-router-flux';
